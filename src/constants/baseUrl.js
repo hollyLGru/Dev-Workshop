@@ -14,7 +14,7 @@ if (typeof window !== 'undefined') {
 ) {
   baseUrl = `https://${process.env.VERCEL_BRANCH_URL}`
 } else {
-  baseUrl = 'http://localhost:3847'
+  baseUrl = 'http://localhost:3000'
 }
 
 export default baseUrl

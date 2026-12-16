@@ -17,7 +17,7 @@ yarn
 yarn dev
 ```
 
-`yarn dev` starts the app on port 3847. Open the URL it prints.
+`yarn dev` starts the app at http://localhost:3000.
 
 The app runs with no `.env` file. Auth0 is skipped and a classroom user is shown. Database queries are skipped and the sample cooperatives are shown.
 

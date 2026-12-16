@@ -7,9 +7,9 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev -H 127.0.0.1 -p 3847",
+    "dev": "next dev -H 127.0.0.1 -p 3000",
     "build": "next build",
-    "start": "next start -H 127.0.0.1 -p 3847"
+    "start": "next start -H 127.0.0.1 -p 3000"
   },
   "dependencies": {
     "@auth0/nextjs-auth0": "3.8.0",
