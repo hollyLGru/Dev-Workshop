@@ -12,15 +12,10 @@ export const metadata = {
 }
 
 export default async function RootLayout({ children }) {
-
-
-
   return (
     <html lang="en">
       <body className="min-h-screen bg-white text-gray-900">
-
-          <StandardLayout>{children}</StandardLayout>
-          
+        <StandardLayout>{children}</StandardLayout>
       </body>
     </html>
   )
