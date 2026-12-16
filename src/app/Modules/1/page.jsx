@@ -1,8 +1,9 @@
-import Link from 'next/link'
-export default function HomePage() {
+export default function ModuleOnePage() {
   return (
     <div>
-      <h1>Module 1 - Reading Prerequisites</h1>
+      <h1>Module 1 - HTML Foundations</h1>
+
+      <h2>Introduction to HTML and CSS</h2>
     </div>
   )
 }
