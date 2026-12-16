@@ -4,7 +4,7 @@ const lessons = [
   {
     title: 'Introduction to JSX and Tailwind',
     detail:
-      'Pages in this workshop are JSX components in src/app. Tailwind classes on the elements handle the styling.',
+      'Pages in this workshop are JSX components in src/app. Tailwind classes on the elements handle the styling..',
   },
   {
     title: 'Elements and Tags',
