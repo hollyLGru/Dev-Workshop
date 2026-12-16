@@ -36,12 +36,6 @@ const lessons = [
 export default function ModuleOnePage() {
   return (
     <div>
-      <Link
-        href="/"
-        className="text-sm font-medium text-gray-500 hover:text-gray-900"
-      >
-        Modules
-      </Link>
       <h1 className="mt-3 text-3xl font-semibold tracking-tight text-gray-900">
         Module 1 - HTML and Tailwind Foundations
       </h1>
