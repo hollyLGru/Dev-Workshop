@@ -5,7 +5,7 @@ const lessons = [
     title: 'What CSS is',
     detail: `CSS is the part of a webpage that controls how things look. HTML puts the heading, the paragraph, and the list on the page. CSS sets the color, the size, the space around each piece, and where those pieces sit next to each other.
 
-In this course you write that CSS with Tailwind. Tailwind gives you a small class name for each style. You add those names on an element with className, separated by spaces. className is the JSX name for the HTML class attribute. text-gray-900 sets the text color. bg-white sets the background. text-3xl sets the size. The browser still applies normal CSS. Tailwind creates that CSS from the class names you chose.
+In our apps, we write that CSS with Tailwind. Tailwind gives you a small class name for each style. You add those names on an element with className, separated by spaces. className is the JSX name for the HTML class attribute. text-gray-900 sets the text color. bg-white sets the background. text-3xl sets the size. The browser still applies normal CSS. Tailwind creates that CSS from the class names you chose.
 
 Read a className from left to right. Each word is one decision about how the element looks.`,
     links: [
