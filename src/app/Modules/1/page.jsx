@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 const lessons = [
   {
-    title: 'HTML',
+    title: 'What is HTML and CSS?',
     detail:
       'HTML and CSS are two languages that work together to create everything that you see when you look at something on the web. HTML is the raw data that a webpage is built out of. All the text, links, cards, lists, and buttons are created in HTML. CSS is what adds style to those plain elements. HTML puts information on a webpage, and CSS positions that information, gives it color, changes the font, and makes it look great! Many great resources out there keep referring to HTML and CSS as programming languages, but if you want to get technical, labeling them as such is not quite accurate, because they are only concerned with presenting information. They are not used to program any logic. JavaScript, which you will be learning later in the course, is a programming language because it’s used to make webpages do things.',
     links: [
@@ -110,7 +110,7 @@ export default function ModuleOnePage() {
   return (
     <div>
       <h1 className="mt-3 text-3xl font-semibold tracking-tight text-gray-900">
-        Module 1 - HTML and Tailwind Foundations
+        Module 1 - HTML Foundations
       </h1>
       <ol className="mt-8 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
         {lessons.map((lesson, index) => (

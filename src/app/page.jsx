@@ -4,7 +4,7 @@ const modules = [
   {
     href: '/modules/1',
     number: '01',
-    title: 'Module 1 - HTML and Tailwind Foundations',
+    title: 'Module 1 - HTML Foundations',
   },
   {
     href: '/modules/2',
