@@ -47,14 +47,14 @@ export default function recipePage() {
         <h2>Steps</h2>
 
         <h3>Get ready</h3>
-        <ol>
+        <ol className="list-decimal pl-5">
           <li>Heat the oven to 350°F.</li>
           <li>Grease a 9 by 5 inch loaf pan.</li>
           <li>Mash the bananas in a large bowl until mostly smooth.</li>
         </ol>
 
         <h3>Mix the batter</h3>
-        <ol>
+        <ol className="list-decimal pl-5">
           <li>
             Stir the melted butter, brown sugar, eggs, vanilla, and yogurt into
             the bananas.
@@ -70,7 +70,7 @@ export default function recipePage() {
         </ol>
 
         <h3>Bake</h3>
-        <ol>
+        <ol className="list-decimal pl-5">
           <li>Pour the batter into the pan and smooth the top.</li>
           <li>Bake for 50 to 60 minutes, until a toothpick comes out clean.</li>
           <li>
