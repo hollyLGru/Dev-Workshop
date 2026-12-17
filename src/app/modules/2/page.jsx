@@ -133,6 +133,16 @@ Screen width works the same way. A class with no prefix applies at every size. A
       },
     ],
   },
+  {
+    title: 'Tailwind Play',
+    detail: `Try out Tailwind CSS in your browser with the interactive playground. Change some different styles to how it changes the each html element.`,
+    links: [
+      {
+        label: 'Tailwind CSS Play',
+        href: 'https://play.tailwindcss.com/',
+      },
+    ],
+  },
 ]
 
 export default function ModuleTwoPage() {
@@ -195,20 +205,11 @@ export default function ModuleTwoPage() {
         <p className="mt-4 text-sm leading-6 text-gray-500">
           <span className="font-medium text-gray-900">Instructions: </span>
           Open the recipe page you built and style it with Tailwind classes.
-          Give the title a size, weight, and color. Make the description
-          smaller and gray. Add margin between the sections. Put the ingredients
-          and steps in a white card with a border and rounded corners. Use
-          list-disc or list-decimal plus left padding so the lists show bullets
-          or numbers.
-        </p>
-        <p className="mt-4 text-sm leading-6 text-gray-500">
-          See example:{' '}
-          <Link
-            href="/modules/1"
-            className="font-medium text-blue-600 hover:text-blue-800 hover:underline"
-          >
-            http://localhost:3000/modules/1
-          </Link>
+          Give the title a size, weight, and color. Make the description smaller
+          and gray. Add margin between the sections. Put the ingredients and
+          steps in a white card with a border and rounded corners. Use list-disc
+          or list-decimal plus left padding so the lists show bullets or
+          numbers.
         </p>
       </section>
     </div>
