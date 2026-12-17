@@ -24,15 +24,64 @@ const lessons = [
       },
     ],
   },
+
   {
     title: 'Elements and Tags',
-    detail:
-      'You still use HTML elements. In JSX the class attribute is className, and every tag closes.',
+    detail: `Almost all elements on an HTML page are pieces of content wrapped in opening and closing HTML tags.
+
+HTML tags are essential building blocks that define the structure and content of a webpage.
+
+Opening tags tell the browser that this is the start of an HTML element. They are comprised of a keyword enclosed in angle brackets. For example, an opening paragraph tag looks like this: <p>.
+
+Closing tags tell the browser where an element ends. They are almost the same as opening tags; the only difference is that they have a forward slash before the keyword. For example, a closing paragraph tag looks like this: </p>.
+
+A full paragraph element looks like this:
+
+<p>some text content</p>
+
+Let's break this down:
+
+• <p> is the opening tag.
+• some text content represents content wrapped within the opening and closing tags.
+• </p> is the closing tag.
+
+You can think of elements as containers for content. The opening and closing tags tell the browser what content the element contains. The browser can then use that information to determine how it should interpret and format the content.
+
+HTML has a vast list of predefined tags that you can use to create all kinds of different elements. It is important to use the correct tags for content. Using the correct tags can have a big impact on how your sites are ranked in search engines and how accessible they are to users who rely on assistive technologies, like screen readers. Using the correct elements for content is called semantic HTML. We will explore this in much more depth later on in the curriculum.`,
+
+    links: [
+      {
+        label: 'HTML Elements HTML & CSS for Absolute Beginners: What is HTML?',
+        href: `https://www.youtube.com/watch?v=X4sClFRMJ00`,
+      },
+      {
+        label: 'W3Schools HTML Elements Tutorial',
+        href: `https://www.w3schools.com/html/html_elements.asp`,
+      },
+    ],
   },
   {
     title: 'Working with Text',
     detail:
       'Paragraphs, headings, strong, and em work the same way. Utilities such as text-lg and font-semibold set size and weight.',
+    links: [
+      {
+        label: 'HTML Elements HTML & CSS for Absolute Beginners: What is HTML?',
+        href: `https://www.theodinproject.com/lessons/foundations-working-with-text`,
+      },
+      {
+        label: 'HTML Attributes W3Schools',
+        href: `https://www.w3schools.com/html/html_attributes.asp`,
+      },
+      {
+        label: 'HTML Headings W3Schools',
+        href: `https://www.w3schools.com/html/html_headings.asp`,
+      },
+      {
+        label: 'HTML Paragraphs W3Schools',
+        href: `https://www.w3schools.com/html/html_paragraphs.asp`,
+      },
+    ],
   },
   {
     title: 'Lists',
@@ -74,22 +123,28 @@ export default function ModuleOnePage() {
               <p className="mt-4 text-sm leading-6 text-gray-500">
                 {lesson.detail}
               </p>
-              <h2 className="text-base font-medium text-gray-900">
-                Literature and Resources:
-              </h2>
-              <p className="mt-1 text-sm leading-6 text-gray-500">
-                {lesson.links?.map((link, index) => (
-                  <span key={link.href}>
-                    <Link
-                      href={link.href}
-                      className="text-sm font-medium text-gray-500 hover:text-gray-900"
-                    >
-                      {link.label}
-                    </Link>
-                    {index < lesson.links.length - 1 && ', '}
-                  </span>
-                ))}
-              </p>
+              {lesson.links?.length > 0 && (
+                <div className="mt-4">
+                  <h3 className="text-base font-medium text-gray-900">
+                    Resources, Exercises and Code Challenges:
+                  </h3>
+
+                  <ul className="mt-2 list-disc space-y-2 pl-5">
+                    {lesson.links.map((link) => (
+                      <li key={link.href}>
+                        <Link
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm font-medium text-blue-600 hover:text-blue-800 hover:underline"
+                        >
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           </li>
         ))}
