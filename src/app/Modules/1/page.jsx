@@ -35,16 +35,6 @@ Opening tags tell the browser that this is the start of an HTML element. They ar
 
 Closing tags tell the browser where an element ends. They are almost the same as opening tags; the only difference is that they have a forward slash before the keyword. For example, a closing paragraph tag looks like this: </p>.
 
-A full paragraph element looks like this:
-
-<p>some text content</p>
-
-Let's break this down:
-
-• <p> is the opening tag.
-• some text content represents content wrapped within the opening and closing tags.
-• </p> is the closing tag.
-
 You can think of elements as containers for content. The opening and closing tags tell the browser what content the element contains. The browser can then use that information to determine how it should interpret and format the content.
 
 HTML has a vast list of predefined tags that you can use to create all kinds of different elements. It is important to use the correct tags for content. Using the correct tags can have a big impact on how your sites are ranked in search engines and how accessible they are to users who rely on assistive technologies, like screen readers. Using the correct elements for content is called semantic HTML. We will explore this in much more depth later on in the curriculum.`,
@@ -84,19 +74,34 @@ HTML has a vast list of predefined tags that you can use to create all kinds of 
     ],
   },
   {
-    title: 'Lists',
-    detail:
-      'ul, ol, and li still mark up lists. Utilities such as space-y-2 space the items.',
-  },
-  {
-    title: 'Links and Images',
-    detail:
-      'Link from next/link moves between pages in the app. Tailwind sets the size and placement of images.',
-  },
-  {
-    title: 'Project: Recipes',
-    detail:
-      'Build the recipe pages as Next.js pages and style them with Tailwind.',
+    title: 'Important HTML Elements to know',
+    detail: 'Lists, Divs, Links, Images, Buttons',
+    links: [
+      {
+        label: 'The Odin Project: Lists',
+        href: `https://www.theodinproject.com/lessons/foundations-lists`,
+      },
+      {
+        label: 'HTML Lists W3Schools',
+        href: `https://www.w3schools.com/html/html_lists.asp`,
+      },
+      {
+        label: 'HTML Divs W3Schools',
+        href: `https://www.w3schools.com/html/html_div.asp`,
+      },
+      {
+        label: 'HTML Links W3Schools',
+        href: `https://www.w3schools.com/html/html_links.asp`,
+      },
+      {
+        label: 'HTML Images W3Schools',
+        href: `https://www.w3schools.com/html/html_images.asp`,
+      },
+      {
+        label: 'HTML Buttons W3Schools',
+        href: `https://www.w3schools.com/html/html_buttons.asp`,
+      },
+    ],
   },
 ]
 
