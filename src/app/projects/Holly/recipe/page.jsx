@@ -1,4 +1,4 @@
-export default function HollyPage() {
+export default function recipePage() {
   return (
     <div>
       <h1>Classic Banana Bread</h1>
@@ -10,8 +10,8 @@ export default function HollyPage() {
           moist for days, and it tastes even better toasted the next morning.
         </p>
         <p>
-          Makes one 9 by 5 inch loaf. About 15 minutes to mix and 55 minutes
-          to bake.
+          Makes one 9 by 5 inch loaf. About 15 minutes to mix and 55 minutes to
+          bake.
         </p>
       </div>
 
@@ -55,9 +55,17 @@ export default function HollyPage() {
 
         <h3>Mix the batter</h3>
         <ol>
-          <li>Stir the melted butter, brown sugar, eggs, vanilla, and yogurt into the bananas.</li>
-          <li>In another bowl, whisk the flour, baking soda, salt, and cinnamon.</li>
-          <li>Add the dry ingredients to the wet ingredients and stir until just combined.</li>
+          <li>
+            Stir the melted butter, brown sugar, eggs, vanilla, and yogurt into
+            the bananas.
+          </li>
+          <li>
+            In another bowl, whisk the flour, baking soda, salt, and cinnamon.
+          </li>
+          <li>
+            Add the dry ingredients to the wet ingredients and stir until just
+            combined.
+          </li>
           <li>Fold in the walnuts and chocolate chips.</li>
         </ol>
 
@@ -65,7 +73,9 @@ export default function HollyPage() {
         <ol>
           <li>Pour the batter into the pan and smooth the top.</li>
           <li>Bake for 50 to 60 minutes, until a toothpick comes out clean.</li>
-          <li>Cool in the pan for 10 minutes, then turn the loaf out onto a rack.</li>
+          <li>
+            Cool in the pan for 10 minutes, then turn the loaf out onto a rack.
+          </li>
           <li>Slice once it is cool enough to hold together.</li>
         </ol>
       </div>
@@ -75,10 +85,14 @@ export default function HollyPage() {
 
         <h3>Storage</h3>
         <h4>On the counter</h4>
-        <p>Wrap the cooled loaf and keep it at room temperature for up to 3 days.</p>
+        <p>
+          Wrap the cooled loaf and keep it at room temperature for up to 3 days.
+        </p>
 
         <h4>In the freezer</h4>
-        <p>Freeze slices for up to 2 months. Toast one straight from the freezer.</p>
+        <p>
+          Freeze slices for up to 2 months. Toast one straight from the freezer.
+        </p>
 
         <h5>A small tip</h5>
         <p>The riper the bananas, the sweeter and more tender the bread.</p>

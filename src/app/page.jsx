@@ -6,8 +6,11 @@ const modules = [
     number: '01',
     title: 'Module 1 - HTML and Tailwind Foundations',
   },
-  { href: '/modules/2', number: '02', title: 'Module 2' },
-  { href: '/modules/3', number: '03', title: 'Module 3' },
+  {
+    href: '/modules/2',
+    number: '02',
+    title: 'Module 2 - CSS and Tailwind',
+  },
 ]
 
 export default function HomePage() {

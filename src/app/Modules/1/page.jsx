@@ -154,6 +154,27 @@ export default function ModuleOnePage() {
           </li>
         ))}
       </ol>
+
+      <section className="mt-8 rounded-2xl border border-gray-200 bg-white px-5 py-4 shadow-sm">
+        <h2 className="text-base font-medium text-gray-900">
+          Project: HTML Recipe
+        </h2>
+        <p className="mt-4 text-sm leading-6 text-gray-500">
+          <span className="font-medium text-gray-900">Instructions: </span>
+          Create a basic recipe page out of HTML elements. Use a combination of
+          elements that you learned about to structure the page in a way that
+          makes sense.
+        </p>
+        <p className="mt-4 text-sm leading-6 text-gray-500">
+          See example:{' '}
+          <Link
+            href="/projects/Holly/recipe"
+            className="font-medium text-blue-600 hover:text-blue-800 hover:underline"
+          >
+            http://localhost:3000/projects/Holly/recipe
+          </Link>
+        </p>
+      </section>
     </div>
   )
 }
