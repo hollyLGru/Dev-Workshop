@@ -112,6 +112,12 @@ export default function ModuleOnePage() {
       <h1 className="mt-3 text-3xl font-semibold tracking-tight text-gray-900">
         Module 2 - CSS and Tailwind
       </h1>
+      <Link
+        href="https://play.tailwindcss.com/"
+        className="mt-8 inline-block rounded-lg bg-gray-900 px-4 py-1.5 text-base font-semibold leading-7 text-white ring-1 ring-gray-900/10 hover:ring-gray-900/20"
+      >
+        Explore Tailwind
+      </Link>
       {/* <ol className="mt-8 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
         {lessons.map((lesson, index) => (
           <li
