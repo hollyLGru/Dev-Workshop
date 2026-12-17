@@ -10,8 +10,8 @@ In this course you write that CSS with Tailwind. Tailwind gives you a small clas
 Read a className from left to right. Each word is one decision about how the element looks.`,
     links: [
       {
-        label: 'Tailwind CSS: Utility-First Fundamentals',
-        href: 'https://v3.tailwindcss.com/docs/utility-first',
+        label: 'What is CSS? And How It Works!',
+        href: 'https://www.youtube.com/watch?v=XPv4EeB0PJ8',
       },
     ],
   },
